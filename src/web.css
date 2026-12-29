@@ -1,0 +1,8 @@
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}
+[role=button]:focus-visible, input:focus-visible { outline: 3px solid #1562a5; outline-offset: 2px; }
+@media (hover: hover) {
+  [role=button]:hover { filter: brightness(.94); }
+}
+#checkout { position: sticky; top: 10px; align-self: flex-start; }

@@ -1,0 +1,62 @@
+{
+  "name": "rushless",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "web": "expo start --web",
+    "demo": "node local/server.mjs",
+    "test": "node tests/domain.test.mjs && node tests/orders.test.mjs && node tests/registration.mjs && node tests/enrollment.mjs && node tests/features.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint app src tests local",
+    "build": "expo export --platform web",
+    "android:export": "expo export --platform android --output-dir dist-android",
+    "demo:build": "EXPO_NO_DOTENV=1 expo export --platform web --output-dir dist-demo",
+    "test:browser": "node tests/browser.mjs",
+    "test:integration": "node tests/orders.test.mjs && node tests/registration.mjs && node tests/enrollment.mjs",
+    "ios:export": "expo export --platform ios --output-dir dist-ios"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~58.0.19",
+    "@supabase/supabase-js": "2.110.8",
+    "barcode-detector": "3.2.6",
+    "expo": "~58.1.5",
+    "expo-camera": "~58.0.15",
+    "expo-constants": "~58.0.16",
+    "expo-crypto": "~58.0.9",
+    "expo-font": "~58.0.12",
+    "expo-linking": "~58.0.18",
+    "expo-router": "~58.1.2",
+    "expo-secure-store": "~58.0.4",
+    "lucide-react-native": "1.96.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-gesture-handler": "3.3.0",
+    "react-native-qrcode-svg": "^6.3.15",
+    "react-native-reanimated": "4.7.1",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-svg": "15.16.0",
+    "react-native-web": "^0.21.2",
+    "react-native-worklets": "0.13.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "embedded-postgres": "18.7.0-beta.19",
+    "eslint": "^9.39.4",
+    "eslint-config-expo": "58.0.4",
+    "pg": "8.23.1",
+    "playwright": "^1.62.1",
+    "typescript": "~6.0.3"
+  },
+  "overrides": {
+    "react-native-svg": {
+      "css-select": "7.0.0"
+    },
+    "@expo/fingerprint": {
+      "minimatch": "11.0.30"
+    }
+  }
+}

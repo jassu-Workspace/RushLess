@@ -1,0 +1,2 @@
+[functions.rush-register]
+verify_jwt = false
